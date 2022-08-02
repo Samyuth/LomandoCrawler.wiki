@@ -1,4 +1,4 @@
-##Update for the Week of 07/10-07/16
+## Update for the Week of 07/10-07/16
 
 For this week I met with Akeyl who is joining on as a contributor for the semester. I described the current state of the project along with my ongoing work in making a text based interface for our directed graph. I explained how I had already done the work to parse choice based nodes from visual novels written with the engine NScripter. After having a conversation on ways we could more broadly generalize this method of parsing such that we are taking into account the actual structure of the language it was brought up that not many games actually use the engine. More modern games use a engine called Ren'Py. To expand this tool out to more games Akeyl decided to look into parsing from this other language while I decided to put my attention towards making this utility interactive and eventually expanding it out to a desktop application. To this effect I am currently debugging problems with the generation of a text based tree.
 
