@@ -39,3 +39,25 @@ In the above all nodes have a label and an id which is generated. The edges have
     "color": "red"
 }
 ```
+
+## Grid_Map.json
+
+The grid_map.json file is generated with the purpose of assisting in the rendering of a flow chart style. It contains a json object with the keys being node labels and the values being an array with the values being in the following order:
+* Label of parent node (null if no parent)
+* Wether the node is an actual node or a "link" to another node, this prevents repeated subtrees
+* Starting x position, the units here are 0 indexed in order of leaf nodes i.e if there is two roots one with 5 children and the other with 3, there will be 8 divisions
+* Ending x position, this is the end of the range so from the scenario described in the previous bullet the ending position in the first layer would be  8
+* The y position, this is the depth of the node 0 indexed in the order it is found
+
+The following is an example of the node that is rendered:
+```
+ "*f415": [
+  [
+   null,
+   true,
+   169,
+   181,
+   0
+  ]
+ ]
+```
