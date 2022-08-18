@@ -2,6 +2,10 @@
 
 For any of the parsers (Lomando, Markiplier, Tsukihime) simply run the main parser script. Depending on what functions are in the main this might have effects but utlimately they should all have a network.json or another type of json output.
 
+### Tsukihime
+
+For this parser it is important to make sure you have a valid game script. In the case of Tsukihime in particular you will need to find a compiled file and then decompile the file with the software listed in the dependencies of [README.md](https://github.com/Samyuth/LomandoCrawler/blob/main/README.md).
+
 ## Electron-UI
 
 First obtain the leveled_tree.json which is needed in the server by running [```nscript_parser.py```](https://github.com/Samyuth/LomandoCrawler/blob/main/Tsukihime/nscript_parser.py):
